@@ -1,0 +1,41 @@
+{
+  "v": {
+    "nama": "Visual",
+    "ringkas": "Anda cenderung menangkap dan menyampaikan pesan melalui apa yang terlihat: gambar, warna, ekspresi, dan susunan.",
+    "kekuatan": ["Mudah menangkap gambaran besar dan pola", "Peka terhadap ekspresi wajah dan gestur", "Terbantu menjelaskan ide lewat contoh, skema, atau tampilan"],
+    "perhatian": ["Penjelasan lisan yang panjang bisa terasa melelahkan", "Pesan bisa terlewat bila hanya disampaikan lewat suara"],
+    "kata_khas": ["terlihat", "gambaran", "jelas", "sudut pandang", "fokus"],
+    "tips": {
+      "kerja": ["Minta bahan tertulis atau diagram sebelum rapat.", "Catat keputusan dalam bagan sederhana, lalu konfirmasikan secara lisan."],
+      "belajar": ["Ubah catatan menjadi peta konsep atau tabel.", "Setelah melihat materi, jelaskan ulang dengan kata-kata sendiri."],
+      "umum": ["Pilih tatap muka atau panggilan video untuk pembicaraan penting.", "Bila belum jelas, minta contoh atau gambarkan pemahaman Anda."]
+    },
+    "cara_menghadapi": ["Tunjukkan gambar, contoh, atau tulisan singkat.", "Jaga kontak mata dan ekspresi yang ramah.", "Mulai dari gambaran besar, lalu masuk ke rincian."]
+  },
+  "a": {
+    "nama": "Auditori",
+    "ringkas": "Anda cenderung menangkap dan menyampaikan pesan melalui apa yang terdengar: percakapan, nada suara, dan pilihan kata.",
+    "kekuatan": ["Nyaman berdiskusi dan bertanya jawab", "Peka terhadap nada suara dan pilihan kata", "Terbantu menata pikiran dengan membicarakannya"],
+    "perhatian": ["Suara bising mudah mengganggu", "Nada bicara orang lain bisa lebih membekas daripada isi pesannya"],
+    "kata_khas": ["terdengar", "cerita", "bunyinya", "senada", "bicarakan"],
+    "tips": {
+      "kerja": ["Bahas hal rumit lewat percakapan singkat, lalu tulis kesimpulannya.", "Ulangi instruksi dengan kata-kata sendiri untuk memastikan."],
+      "belajar": ["Belajar lewat diskusi atau menjelaskan materi kepada teman.", "Rekam ringkasan suara, lalu lengkapi dengan catatan."],
+      "umum": ["Pilih tempat yang tenang untuk pembicaraan penting.", "Bila nada seseorang mengganggu Anda, tanyakan dulu maksudnya."]
+    },
+    "cara_menghadapi": ["Beri waktu untuk berdiskusi dan bertanya.", "Perhatikan nada, tempo, dan pilihan kata Anda.", "Sampaikan poin secara runtut dan rangkum secara lisan."]
+  },
+  "k": {
+    "nama": "Kinestetik",
+    "ringkas": "Anda cenderung menangkap dan menyampaikan pesan melalui pengalaman: mencoba, bergerak, dan merasakan suasana.",
+    "kekuatan": ["Cepat memahami lewat praktik", "Peka terhadap suasana dan kenyamanan lawan bicara", "Mampu membuat ide terasa nyata lewat tindakan"],
+    "perhatian": ["Duduk menyimak terlalu lama bisa terasa berat", "Keputusan bisa terlalu mengandalkan rasa bila data tidak dicek"],
+    "kata_khas": ["terasa", "pegang", "coba", "langkah", "nyaman"],
+    "tips": {
+      "kerja": ["Usulkan simulasi atau uji coba kecil sebelum memutuskan.", "Cek rasa Anda dengan satu atau dua data pendukung."],
+      "belajar": ["Belajar dalam sesi pendek yang diselingi gerak dan latihan soal.", "Cari contoh nyata atau praktik untuk setiap konsep."],
+      "umum": ["Bicarakan hal penting sambil berjalan santai bila memungkinkan.", "Sebutkan apa yang Anda rasakan agar orang lain tidak menebak."]
+    },
+    "cara_menghadapi": ["Ajak mencoba, mempraktikkan, atau memberi contoh nyata.", "Beri jeda dan jangan terburu-buru.", "Bangun suasana nyaman sebelum masuk ke inti."]
+  }
+}

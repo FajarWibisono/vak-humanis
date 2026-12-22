@@ -1,0 +1,37 @@
+{
+  "versi": "1.0",
+  "situasi": [
+    {"id": "S01", "teks": "Saat melihat-lihat buku di toko, apa yang paling cepat menarik perhatian Anda?", "v": "Sampul, gambar, dan tata letak halamannya", "a": "Judul yang enak diucapkan atau ulasan yang pernah saya dengar", "k": "Rasa buku itu saat dipegang dan dibolak-balik"},
+    {"id": "S02", "teks": "Seseorang menyampaikan gagasan baru kepada Anda. Apa reaksi pertama Anda?", "v": "Membayangkan gambaran besarnya di kepala", "a": "Bertanya dan membahasnya lebih lanjut", "k": "Merasakan apakah gagasan itu pas dan bisa dicoba"},
+    {"id": "S03", "teks": "Saat menghadapi masalah yang rumit, apa yang paling membantu Anda?", "v": "Membuat coretan atau skema agar polanya terlihat", "a": "Membicarakannya dengan seseorang sampai jelas", "k": "Mencoba satu langkah dan merasakan hasilnya"},
+    {"id": "S04", "teks": "Anda ingin meyakinkan peserta rapat atau diskusi. Cara apa yang paling sering Anda pilih?", "v": "Menunjukkan gambar, grafik, atau contoh tampilannya", "a": "Menjelaskan alasannya secara lisan dengan runtut", "k": "Mengajak mereka mencoba atau mengalami contohnya"},
+    {"id": "S05", "teks": "Anda membutuhkan informasi tentang hal yang belum Anda kenal. Apa yang lebih dulu Anda lakukan?", "v": "Mencari foto, bagan, atau video contohnya", "a": "Bertanya dan menyimak penjelasan orang yang paham", "k": "Mendatangi, memegang, atau mencobanya langsung"},
+    {"id": "S06", "teks": "Saat berselisih pendapat, apa yang paling Anda tangkap dari lawan bicara?", "v": "Raut wajah dan tatapan matanya", "a": "Nada suara dan pilihan katanya", "k": "Suasana tegang atau tenang yang terasa di tubuh saya"},
+    {"id": "S07", "teks": "Apa yang paling membuat Anda betah mengikuti seminar atau kelas?", "v": "Slide, gambar, dan peragaan yang menarik dilihat", "a": "Gaya bicara narasumber dan tanya jawabnya", "k": "Praktik, simulasi, dan kegiatan bergerak"},
+    {"id": "S08", "teks": "Kapan Anda paling merasa dihargai oleh orang terdekat?", "v": "Saat melihat wajah mereka berbinar menyambut saya", "a": "Saat mendengar ucapan terima kasih yang tulus", "k": "Saat mereka hadir dan membantu saya secara nyata"},
+    {"id": "S09", "teks": "Anda baru mendapat kendaraan baru. Apa yang pertama kali Anda nikmati?", "v": "Warna, bentuk, dan tampilan bagian dalamnya", "a": "Suara mesin dan kualitas audionya", "k": "Rasa duduk, memegang kemudi, dan menjalankannya"},
+    {"id": "S10", "teks": "Dalam perjalanan jauh, apa yang paling membuat Anda menikmatinya?", "v": "Pemandangan yang berganti-ganti", "a": "Obrolan, musik, atau siniar yang menemani", "k": "Tempat duduk yang nyaman dan leluasa bergerak"},
+    {"id": "S11", "teks": "Apa yang biasanya terjadi saat Anda mendengar lagu yang Anda sukai?", "v": "Muncul gambaran atau adegan di kepala saya", "a": "Saya ikut bernyanyi atau menyimak lirik dan nadanya", "k": "Kaki, tangan, atau tubuh saya ikut bergerak"},
+    {"id": "S12", "teks": "Bila semua kursus ini gratis, mana yang paling menarik bagi Anda?", "v": "Menggambar, desain, atau fotografi", "a": "Menyanyi, alat musik, atau siaran", "k": "Bela diri, tari, atau kerajinan tangan"},
+    {"id": "S13", "teks": "Apa yang paling mudah memecah konsentrasi Anda?", "v": "Orang lalu-lalang atau meja yang berantakan", "a": "Suara percakapan atau bunyi notifikasi", "k": "Kursi yang tidak nyaman atau suhu ruangan"},
+    {"id": "S14", "teks": "Saat Anda sedang kesal, tanda apa yang paling mudah dikenali?", "v": "Raut wajah dan tatapan saya berubah", "a": "Nada atau volume suara saya berubah", "k": "Tubuh saya menegang atau saya ingin bergerak pergi"},
+    {"id": "S15", "teks": "Anda punya kabar gembira. Bagaimana Anda paling ingin membagikannya?", "v": "Mengirim foto atau video momennya", "a": "Menelepon dan menceritakannya", "k": "Menemui orangnya dan merayakan bersama"},
+    {"id": "S16", "teks": "Seseorang menanyakan arah ke suatu tempat. Apa yang paling alami Anda lakukan?", "v": "Menggambar denah atau menunjukkan peta", "a": "Menyebutkan urutan jalan dan belokannya", "k": "Mengantarnya atau berjalan bersama sebagian jalan"},
+    {"id": "S17", "teks": "Sehari setelah berkenalan dengan seseorang, apa yang paling Anda ingat?", "v": "Wajah atau penampilannya", "a": "Suara atau hal yang ia katakan", "k": "Rasa nyaman atau kegiatan saat bersamanya"},
+    {"id": "S18", "teks": "Anda menerima tugas baru. Instruksi seperti apa yang paling jelas bagi Anda?", "v": "Ada contoh jadi, gambar, atau diagram alurnya", "a": "Dijelaskan secara lisan dan saya bisa bertanya", "k": "Dipandu sambil langsung mempraktikkannya"}
+  ],
+  "pernyataan": [
+    {"id": "P01", "modalitas": "v", "teks": "Saya lebih cepat menangkap maksud seseorang bila ia menunjukkan gambar atau contoh."},
+    {"id": "P02", "modalitas": "a", "teks": "Saya cepat menyadari perubahan nada suara lawan bicara."},
+    {"id": "P03", "modalitas": "k", "teks": "Saya baru benar-benar paham penjelasan seseorang setelah mencobanya sendiri."},
+    {"id": "P04", "modalitas": "v", "teks": "Saat bicara, saya sering memakai ungkapan seperti \"kelihatannya\" atau \"gambarannya begini\"."},
+    {"id": "P05", "modalitas": "a", "teks": "Saat bicara, saya sering memakai ungkapan seperti \"kedengarannya\" atau \"coba ceritakan\"."},
+    {"id": "P06", "modalitas": "k", "teks": "Saat bicara, saya sering memakai ungkapan seperti \"rasanya\" atau \"kita jalani dulu\"."},
+    {"id": "P07", "modalitas": "v", "teks": "Saat menyimak cerita, saya melihat adegannya di dalam pikiran."},
+    {"id": "P08", "modalitas": "a", "teks": "Saya lebih mudah mengingat pesan yang dibahas secara lisan."},
+    {"id": "P09", "modalitas": "k", "teks": "Saya banyak menggerakkan tangan atau tubuh saat menjelaskan sesuatu."},
+    {"id": "P10", "modalitas": "v", "teks": "Saya perlu melihat wajah lawan bicara agar yakin memahami maksudnya."},
+    {"id": "P11", "modalitas": "a", "teks": "Untuk urusan penting, saya lebih suka menelepon atau berbincang."},
+    {"id": "P12", "modalitas": "k", "teks": "Tubuh saya cepat merasakan suasana nyaman atau tegang dalam percakapan."}
+  ]
+}
